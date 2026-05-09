@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Websiteku</title>
+</head>
+<body style="background-color: lightblue;">
+
+    <h1 style="color: darkblue;">Judul Pertamaku</h1>
+    <p style="color: black;">Paragraf pertama saya.</p>
+
+</body>
+</html>
